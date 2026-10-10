@@ -63,7 +63,7 @@ Cloud         Docker · GCP Cloud Run · Cloud Storage · Vercel · Git
 ## Education
 
 **IIT Madras** — B.S. Data Science and Applications (Online Degree)  
-CGPA 7.6 · Sept 2023 – Aug 2027 · 4th year
+· Sept 2023 – Aug 2027 · 3rd year
 
 ---
 
