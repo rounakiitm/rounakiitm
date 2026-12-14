@@ -22,7 +22,7 @@ Based in Chennai. I build backend + AI systems — RAG, document intelligence, a
 | Project | What it is | Stack |
 |--------|------------|--------|
 | **[Book RAG](https://github.com/rounakiitm)** | PDF Q&A with grounded answers + page citations | FastAPI, Gemini, pgvector, Cloud Run, Streamlit |
-| **[Bill Desk](https://github.com/rounakiitm)** | Bill/invoice IDP — upload → extract → dashboard | Next.js, Gemini Vision, Supabase, Docker |
+| **[Bill Desk](https://github.com/rounakiitm/bill-desk)** | Invoice processing MVP: upload → Gemini extraction → review, filters, CSV export | Next.js, Gemini Vision, browser storage |
 | **[ChennaiBites](https://github.com/rounakiitm)** | WhatsApp restaurant ordering agent | FastAPI, Gemini, Streamlit, Edge Functions |
 
 > Update the three links above to the real repo URLs once those repos are public.
@@ -31,7 +31,7 @@ Based in Chennai. I build backend + AI systems — RAG, document intelligence, a
 Upload a PDF → chunk & embed → retrieve with pgvector → answer with citations. API on Cloud Run; web UI with Supabase Auth.
 
 ### Bill Desk
-Image upload (single/bulk) → Gemini vision OCR → Postgres + storage → searchable dashboard (status, category, date, amount).
+Image upload (single/bulk) → Gemini Vision OCR → review, status/category/date/amount filters and CSV export. Current MVP stores invoices in this browser; shared database persistence is not yet configured.
 
 ### ChennaiBites
 Natural language order → menu search → price preview → confirm. Prices from DB only. Streamlit simulator + Meta WhatsApp webhook.
